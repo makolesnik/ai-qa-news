@@ -9,72 +9,52 @@
     <managingEditor>MK</managingEditor>
     <generator>AI QA Feed Generator</generator>
     <item>
-      <title>Linear Regression with Closed-Form Training via QR Decomposition and a
-        Back-Substitution Solve Method with JavaScript</title>
-      <link>
-        https://jamesmccaffreyblog.com/2026/12/28/linear-regression-with-closed-form-training-via-qr-decomposition-and-a-back-substitution-solve-method-with-javascript/</link>
-      <pubDate>Mon, 28 Dec 2026 11:30:20 +0000</pubDate>
+      <title>Which Attention Mechanisms Do Open-Weight LLMs Use in 2026?</title>
+      <link>https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html</link>
+      <pubDate>Mon, 28 Dec 2026 15:06:00 +0000</pubDate>
       <category>MACHINE_LEARNING/DEEP_LEARNING</category>
       <level>SENIOR</level>
-      <rank>9</rank>
+      <rank>2</rank>
     </item>
     <item>
-      <title>Playwright MCP find vs Snapshot: 3.2x to 267x Fewer Tokens</title>
-      <link>https://garyparker.dev/blog/playwright-mcp-find-vs-full-snapshot</link>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <category>PLAYWRIGHT</category>
-      <level>JUNIOR</level>
-      <rank>1</rank>
+      <title>2026 – A Year Filled to the Brim</title>
+      <link>https://www.lisihocke.com/2026/12/2026-a-year-filled-to-the-brim.html</link>
+      <pubDate>Mon, 28 Dec 2026 17:28:58 +0000</pubDate>
+      <category>SOFT_SKILLS/WELLNESS/COACHING</category>
+      <level>MANAGER</level>
+      <rank>15</rank>
     </item>
     <item>
-      <title>SRE Weekly Issue #549</title>
-      <link>https://sreweekly.com/sre-weekly-issue-549/</link>
-      <pubDate>Mon, 28 Dec 2026 05:03:52 +0000</pubDate>
-      <category>SRE</category>
+      <title>#198 · Seams, Guardrails, and Staging Surfaces in AI Workflows</title>
+      <link>https://daily.testingeducation.org/podcast/2026-12-28/</link>
+      <pubDate>Mon, 28 Dec 2026 08:30:45 +0000</pubDate>
+      <category>BOOKS/CONFERENCES/PODCASTS/RESOURCES</category>
       <level>SENIOR</level>
-      <rank>14</rank>
+      <rank>21</rank>
     </item>
     <item>
-      <title>A World Appears</title>
-      <link>https://adiamond.me/2026/12/a-world-appears/</link>
-      <pubDate>Sun, 27 Dec 2026 16:04:31 +0000</pubDate>
+      <title>malloc() is more complex than I imagined</title>
+      <link>https://ankursethi.com/blog/malloc-is-more-complex-than-i-imagined/</link>
+      <pubDate>Mon, 28 Dec 2026 10:24:00 +0000</pubDate>
       <category>OTHER</category>
       <level>JUNIOR</level>
+      <rank>19</rank>
+    </item>
+    <item>
+      <title>How Meta’s Andromeda Evaluates More Than a Billion Ads per Second</title>
+      <link>https://blog.bytebytego.com/p/how-metas-andromeda-evaluates-more</link>
+      <pubDate>Mon, 28 Dec 2026 16:30:59 +0000</pubDate>
+      <category>AI_(general)</category>
+      <level>SENIOR</level>
       <rank>16</rank>
     </item>
     <item>
-      <title>Green on a Broken Login: Testing Passkeys with Playwright</title>
-      <link>
-        https://www.thegreenreport.blog/articles/green-on-a-broken-login-testing-passkeys-with-playwright/green-on-a-broken-login-testing-passkeys-with-playwright.html</link>
-      <pubDate>Mon, 28 Dec 2026 02:04:26 +0000</pubDate>
-      <category>PLAYWRIGHT</category>
+      <title>Is AI Bloating Your Test Suite? What 30 Repos Show</title>
+      <link>https://dev-tester.com/is-ai-bloating-your-test-suite-what-30-repos-show/</link>
+      <pubDate>Mon, 28 Dec 2026 11:00:00 +0000</pubDate>
+      <category>AI_GENERATED_TESTS</category>
       <level>SENIOR</level>
-      <rank>6</rank>
-    </item>
-    <item>
-      <title>Building Learning Organisations From The Inside Out</title>
-      <link>
-        https://codemanship.wordpress.com/2026/12/27/building-learning-organisations-from-the-inside-out/</link>
-      <pubDate>Sun, 27 Dec 2026 11:43:17 +0000</pubDate>
-      <category>ENGINEERING_CULTURE_QUALITY</category>
-      <level>MANAGER</level>
-      <rank>5</rank>
-    </item>
-    <item>
-      <title>malloc is more complex than I imagined</title>
-      <link>https://ankursethi.com/blog/malloc-is-more-complex-than-i-imagined/</link>
-      <pubDate>Mon, 28 Dec 2026 10:24:21 +0000</pubDate>
-      <category>OTHER</category>
-      <level>SENIOR</level>
-      <rank>25</rank>
-    </item>
-    <item>
-      <title>2026 in Review</title>
-      <link>https://www.kenst.com/2026-in-review/</link>
-      <pubDate>Sun, 27 Dec 2026 17:47:24 +0000</pubDate>
-      <category>SOFT_SKILLS/WELLNESS/COACHING</category>
-      <level>JUNIOR</level>
-      <rank>14</rank>
+      <rank>3</rank>
     </item>
     <item>
       <title>Repeat after me.</title>
@@ -82,7 +62,74 @@
       <pubDate>Mon, 28 Dec 2026 06:21:30 +0000</pubDate>
       <category>AI_(general)</category>
       <level>JUNIOR</level>
-      <rank>9</rank>
+      <rank>11</rank>
+    </item>
+    <item>
+      <title>Speed, identity, and weekly readings!</title>
+      <link>https://refactoring.fm/p/speed-identity-and-weekly-readings</link>
+      <pubDate>Mon, 28 Dec 2026 11:02:06 +0000</pubDate>
+      <category>SOFT_SKILLS/WELLNESS/COACHING</category>
+      <level>SENIOR</level>
+      <rank>25</rank>
+    </item>
+    <item>
+      <title>The Display Setup</title>
+      <link>https://randsinrepose.com/archives/the-display-setup/</link>
+      <pubDate>Mon, 28 Dec 2026 17:47:32 +0000</pubDate>
+      <category>DIY/FUN</category>
+      <level>JUNIOR</level>
+      <rank>17</rank>
+    </item>
+    <item>
+      <title>10 engineering management predictions for 2027</title>
+      <link>https://www.manager.dev/newsletter/10-engineering-management-predictions-for-2027</link>
+      <pubDate>Tue, 29 Dec 2026 07:01:00 +0000</pubDate>
+      <category>CAREER</category>
+      <level>MANAGER</level>
+      <rank>14</rank>
+    </item>
+    <item>
+      <title>QSheet: A Decision Canvas</title>
+      <link>https://benjamincongdon.me/blog/2026/12/28/QSheet-A-Decision-Canvas/</link>
+      <pubDate>Tue, 29 Dec 2026 01:00:00 +0000</pubDate>
+      <category>AGENTS/SKILLS/AGENTIC</category>
+      <level>SENIOR</level>
+      <rank>5</rank>
+    </item>
+    <item>
+      <title>We Asked for 8 Years. Cypress Can Now Run Tests in Parallel Without Cypress Cloud!</title>
+      <link>
+        https://schathurangaj.medium.com/we-asked-for-8-years-cypress-can-now-run-tests-in-parallel-without-cypress-cloud-885ae7bcae8c?source=rss-78bf9f9a167a------2</link>
+      <pubDate>Mon, 28 Dec 2026 16:42:42 +0000</pubDate>
+      <category>CYPRESS</category>
+      <level>JUNIOR</level>
+      <rank>3</rank>
+    </item>
+    <item>
+      <title>“Where Did the Button Go?” Is the Wrong Question for a Self-Healing Test</title>
+      <link>
+        https://schathurangaj.medium.com/where-did-the-button-go-is-the-wrong-question-for-a-self-healing-test-93b9c3e96bca?source=rss-78bf9f9a167a------2</link>
+      <pubDate>Mon, 28 Dec 2026 04:21:44 +0000</pubDate>
+      <category>TEST_AUTOMATION</category>
+      <level>SENIOR</level>
+      <rank>1</rank>
+    </item>
+    <item>
+      <title>Чи живий Gherkin, коли код пише ШІ: карго-культ, українська специфіка та експеримент на
+        новорічній грі</title>
+      <link>https://dou.ua/forums/topic/64494/</link>
+      <pubDate>Tue, 29 Dec 2026 12:00:07 +0000</pubDate>
+      <category>AI_GENERATED_TESTS</category>
+      <level>SENIOR</level>
+      <rank>14</rank>
+    </item>
+    <item>
+      <title>Запустили chekchek - open source бухгалтерію на Rust. Про архітектуру й коректність</title>
+      <link>https://dou.ua/forums/topic/64529/</link>
+      <pubDate>Mon, 28 Dec 2026 17:41:34 +0000</pubDate>
+      <category>AI_(general)</category>
+      <level>SENIOR</level>
+      <rank>19</rank>
     </item>
     <item>
       <title>Front-end Digest № 184: CSS offset-path для новорічних гірлянд, дешевші агенти з WebMCP
@@ -91,7 +138,7 @@
       <pubDate>Mon, 28 Dec 2026 13:00:07 +0000</pubDate>
       <category>BOOKS/CONFERENCES/PODCASTS/RESOURCES</category>
       <level>JUNIOR</level>
-      <rank>10</rank>
+      <rank>12</rank>
     </item>
     <item>
       <title>FP8 KV-cache у vLLM: як вирівнювання блоків зрізало Warm RAG goodput на 52,5%</title>
@@ -102,29 +149,76 @@
       <rank>12</rank>
     </item>
     <item>
-      <title>Executive briefing: An employee sent about $25 million after a video call with a fake
-        CFO. What you tell the bank, and your team, in the first few minutes.</title>
-      <link>https://natesnewsletter.substack.com/p/protect-family-business-ai-scams</link>
-      <pubDate>Sun, 27 Dec 2026 16:02:04 +0000</pubDate>
-      <category>SECURITY_TESTING</category>
-      <level>MANAGER</level>
-      <rank>3</rank>
-    </item>
-    <item>
-      <title>How to hand Claude Code bigger work</title>
-      <link>https://addyo.substack.com/p/how-to-hand-claude-code-bigger-work</link>
-      <pubDate>Sun, 27 Dec 2026 15:30:48 +0000</pubDate>
-      <category>AGENTS/SKILLS/AGENTIC</category>
-      <level>JUNIOR</level>
+      <title>Binary Classification from Scratch Via Neural Network with Standard Sigmoid-BCEE Using
+        C#</title>
+      <link>
+        https://jamesmccaffreyblog.com/2026/12/29/binary-classification-from-scratch-via-neural-network-with-standard-sigmoid-bcee-using-csharp/</link>
+      <pubDate>Tue, 29 Dec 2026 11:31:56 +0000</pubDate>
+      <category>MACHINE_LEARNING/DEEP_LEARNING</category>
+      <level>SENIOR</level>
       <rank>6</rank>
     </item>
     <item>
-      <title>Why would I even want that?</title>
-      <link>https://jessitron.com/2026/12/27/why-would-i-even-want-that/</link>
-      <pubDate>Sun, 27 Dec 2026 17:54:00 +0000</pubDate>
-      <category>SOFT_SKILLS/WELLNESS/COACHING</category>
-      <level>JUNIOR</level>
-      <rank>11</rank>
+      <title>Linear Regression with Closed-Form Training via QR Decomposition and a
+        Back-Substitution Solve Method with JavaScript</title>
+      <link>
+        https://jamesmccaffreyblog.com/2026/12/28/linear-regression-with-closed-form-training-via-qr-decomposition-and-a-back-substitution-solve-method-with-javascript/</link>
+      <pubDate>Mon, 28 Dec 2026 11:30:20 +0000</pubDate>
+      <category>MACHINE_LEARNING/DEEP_LEARNING</category>
+      <level>SENIOR</level>
+      <rank>7</rank>
+    </item>
+    <item>
+      <title>Engineering Leadership in 2026</title>
+      <link>https://newsletter.eng-leadership.com/p/engineering-leadership-in-2026</link>
+      <pubDate>Mon, 28 Dec 2026 21:18:23 +0000</pubDate>
+      <category>BOOKS/CONFERENCES/PODCASTS/RESOURCES</category>
+      <level>MANAGER</level>
+      <rank>10</rank>
+    </item>
+    <item>
+      <title>Faces On Toast – Why We’re Easy Marks for Language Models</title>
+      <link>
+        https://codemanship.wordpress.com/2026/12/29/faces-on-toast-why-were-easy-marks-for-language-models/</link>
+      <pubDate>Tue, 29 Dec 2026 09:02:04 +0000</pubDate>
+      <category>AI_(general)</category>
+      <level>SENIOR</level>
+      <rank>12</rank>
+    </item>
+    <item>
+      <title>I Just Wanted Some Flags</title>
+      <link>
+        https://javascript.plainenglish.io/i-just-wanted-some-flags-525f5b9fdfe9?source=rss-b803f657c5e8------2</link>
+      <pubDate>Tue, 29 Dec 2026 04:28:05 +0000</pubDate>
+      <category>OTHER</category>
+      <level>SENIOR</level>
+      <rank>27</rank>
+    </item>
+    <item>
+      <title>SRE Weekly Issue #549</title>
+      <link>https://sreweekly.com/sre-weekly-issue-549/</link>
+      <pubDate>Mon, 28 Dec 2026 05:03:52 +0000</pubDate>
+      <category>SRE</category>
+      <level>SENIOR</level>
+      <rank>13</rank>
+    </item>
+    <item>
+      <title>From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog</title>
+      <link>
+        https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss-c3aeaf49d8a4------2</link>
+      <pubDate>Mon, 28 Dec 2026 16:01:02 +0000</pubDate>
+      <category>MACHINE_LEARNING/DEEP_LEARNING</category>
+      <level>SENIOR</level>
+      <rank>10</rank>
+    </item>
+    <item>
+      <title>Extraction Models vs. Cheap LLMs: What You Get for the Lower Price</title>
+      <link>
+        https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/</link>
+      <pubDate>Mon, 28 Dec 2026 14:36:00 +0000</pubDate>
+      <category>AI_(general)</category>
+      <level>SENIOR</level>
+      <rank>16</rank>
     </item>
     <item>
       <title>One "Equals" Sign Flips Claude's ChatGPT-Filename Gap From -26 to +117</title>
@@ -133,16 +227,33 @@
       <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
       <category>AI_GENERATED_TESTS</category>
       <level>SENIOR</level>
-      <rank>19</rank>
+      <rank>17</rank>
     </item>
     <item>
-      <title>Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox</title>
+      <title>How to Verify a Software Handover with an Evidence Log</title>
       <link>
-        https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/</link>
-      <pubDate>Sun, 27 Dec 2026 12:24:00 +0000</pubDate>
-      <category>AI_(general)</category>
+        https://www.softwaretestingmagazine.com/knowledge/how-to-verify-a-software-handover-with-an-evidence-log/</link>
+      <pubDate>Mon, 28 Dec 2026 17:27:54 +0000</pubDate>
+      <category>TEST_STRATEGY/PLANNING/PROCESS</category>
       <level>SENIOR</level>
-      <rank>18</rank>
+      <rank>1</rank>
+    </item>
+    <item>
+      <title>The best of build mode in 2026</title>
+      <link>https://newsletter.posthog.com/p/the-best-of-build-mode-in-2026</link>
+      <pubDate>Mon, 28 Dec 2026 19:38:26 +0000</pubDate>
+      <category>BOOKS/CONFERENCES/PODCASTS/RESOURCES</category>
+      <level>JUNIOR</level>
+      <rank>14</rank>
+    </item>
+    <item>
+      <title>Generative AI in Software Testing: Real Use Cases</title>
+      <link>
+        https://mykeralduxin.medium.com/generative-ai-in-software-testing-real-use-cases-4a0d146b87dc?source=rss-d3449a3ca6e4------2</link>
+      <pubDate>Mon, 28 Dec 2026 15:01:05 +0000</pubDate>
+      <category>AI_GENERATED_TESTS</category>
+      <level>JUNIOR</level>
+      <rank>7</rank>
     </item>
     <item>
       <title>🩸 lang sped up my alfred workflows by 27x</title>
@@ -150,184 +261,24 @@
       <pubDate>Mon, 28 Dec 2026 03:09:50 +0000</pubDate>
       <category>OTHER</category>
       <level>JUNIOR</level>
-      <rank>18</rank>
-    </item>
-    <item>
-      <title>Publishing Git repos with a static site generator</title>
-      <link>https://simonwillison.net/2026/Dec/27/git-repos-static/</link>
-      <pubDate>Sun, 27 Dec 2026 12:25:25 +0000</pubDate>
-      <category>OTHER</category>
-      <level>SENIOR</level>
-      <rank>27</rank>
-    </item>
-    <item>
-      <title>Endings and Beginnings</title>
-      <link>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</link>
-      <pubDate>Sun, 27 Dec 2026 11:54:04 +0000</pubDate>
-      <category>AI_GENERATED_TESTS</category>
-      <level>MANAGER</level>
-      <rank>8</rank>
-    </item>
-    <item>
-      <title>You Can't Force People to Fix Things: An Interview with Colin Percival</title>
-      <link>https://simonwillison.net/2026/Dec/27/hn-51072289/</link>
-      <pubDate>Sun, 27 Dec 2026 10:05:56 +0000</pubDate>
-      <category>AI_GENERATED_TESTS</category>
-      <level>SENIOR</level>
       <rank>19</rank>
     </item>
     <item>
-      <title>How to BMI Calculator: Transparent Math in JavaScript</title>
-      <link>
-        https://dev.to/nadiapatel_fitsums/how-to-bmi-calculator-transparent-math-in-javascript-k5m</link>
-      <pubDate>Mon, 28 Dec 2026 13:00:07 +0000</pubDate>
-      <category>DIY/FUN</category>
-      <level>JUNIOR</level>
-      <rank>22</rank>
-    </item>
-    <item>
-      <title>Claude Code की todo लिस्ट सेशन के साथ ग़ायब हो जाती है, टास्क रखने की चार जगहें ये हैं,
-        osFoundry समेत</title>
-      <link>
-        https://dev.to/bbt-hi/claude-code-kii-todo-listt-seshn-ke-saath-gaayb-ho-jaatii-hai-ttaask-rkhne-kii-caar-jghen-ye-hain-osfoundry-l47</link>
-      <pubDate>Mon, 28 Dec 2026 13:00:05 +0000</pubDate>
-      <category>AGENTS/SKILLS/AGENTIC</category>
-      <level>JUNIOR</level>
-      <rank>4</rank>
-    </item>
-    <item>
-      <title>Parallel Fan-Out Subagent Aggregation With Deterministic Merge Rules</title>
-      <link>
-        https://dev.to/zubair933/parallel-fan-out-subagent-aggregation-with-deterministic-merge-rules-247g</link>
-      <pubDate>Mon, 28 Dec 2026 13:00:03 +0000</pubDate>
-      <category>AGENTS/SKILLS/AGENTIC</category>
-      <level>SENIOR</level>
-      <rank>1</rank>
-    </item>
-    <item>
-      <title>Payee and tax representative in XRechnung and ZUGFeRD: BG-10, BG-11, BG-12 — 26 checks
-        on BT-59–BT-69 and payeeparty.js</title>
-      <link>
-        https://dev.to/ongyeollab/payee-and-tax-representative-in-xrechnung-and-zugferd-bg-10-bg-11-bg-12-26-checks-on-4ae1</link>
-      <pubDate>Mon, 28 Dec 2026 13:00:02 +0000</pubDate>
-      <category>DESIGN/PATTERNS/ARCHITECTURE</category>
-      <level>SENIOR</level>
-      <rank>20</rank>
-    </item>
-    <item>
-      <title>Keep a bot running 24/7 on a VPS (so it never silently dies)</title>
-      <link>https://dev.to/eqvps/keep-a-bot-running-247-on-a-vps-so-it-never-silently-dies-239</link>
-      <pubDate>Mon, 28 Dec 2026 13:00:02 +0000</pubDate>
+      <title>Українська FP-7 у бою, випробування Fire Point та нові ракети ППО | Мілтех Дайджест #7</title>
+      <link>https://dou.ua/lenta/articles/dou-miltech-digest-7/</link>
+      <pubDate>Tue, 29 Dec 2026 11:30:06 +0000</pubDate>
       <category>OTHER</category>
-      <level>JUNIOR</level>
-      <rank>21</rank>
-    </item>
-    <item>
-      <title>AI agents vs traditional workflow automation: when to use each (decide step by step)</title>
-      <link>
-        https://dev.to/xzola/ai-agents-vs-traditional-workflow-automation-when-to-use-each-decide-step-by-step-1om2</link>
-      <pubDate>Mon, 28 Dec 2026 13:00:01 +0000</pubDate>
-      <category>AI_(general)</category>
-      <level>SENIOR</level>
+      <level>MANAGER</level>
       <rank>16</rank>
     </item>
     <item>
-      <title>I diffed a Chinese ministry's draft rule against the final text. One group of people
-        appears only at the end</title>
-      <link>
-        https://dev.to/hcxshh/i-diffed-a-chinese-ministrys-draft-rule-against-the-final-text-one-group-of-people-appears-only-40ai</link>
-      <pubDate>Mon, 28 Dec 2026 13:00:00 +0000</pubDate>
-      <category>OTHER</category>
+      <title>«Це вже друге моє звільнення цього року». П’ять історій айтівців про скорочення
+        у 2026-му</title>
+      <link>https://dou.ua/lenta/articles/layoff-2026-stories/</link>
+      <pubDate>Tue, 29 Dec 2026 08:00:06 +0000</pubDate>
+      <category>CAREER</category>
       <level>JUNIOR</level>
-      <rank>17</rank>
-    </item>
-    <item>
-      <title>Скоркард знаменитых споров 4: Дэрроу против Старра (1920) — когда дебаты были билетным
-        спортом</title>
-      <link>
-        https://dev.to/debatora/skorkard-znamienitykh-sporov-4-derrou-protiv-starra-1920-koghda-diebaty-byli-bilietnym-sportom-1gm</link>
-      <pubDate>Mon, 28 Dec 2026 13:00:00 +0000</pubDate>
-      <category>OTHER</category>
-      <level>JUNIOR</level>
-      <rank>16</rank>
-    </item>
-    <item>
-      <title>Evaluating AI Agents: Quality, Safety and Reliability</title>
-      <link>https://dev.to/theroshannane/evaluating-ai-agents-quality-safety-and-reliability-3b84</link>
-      <pubDate>Mon, 28 Dec 2026 13:00:00 +0000</pubDate>
-      <category>AI_(general)</category>
-      <level>SENIOR</level>
-      <rank>7</rank>
-    </item>
-    <item>
-      <title>The compute grants exist. Most of them were written for someone with a university
-        badge.</title>
-      <link>
-        https://dev.to/saifuddin/the-compute-grants-exist-most-of-them-were-written-for-someone-with-a-university-badge-1bla</link>
-      <pubDate>Mon, 28 Dec 2026 13:00:00 +0000</pubDate>
-      <category>PRODUCT_QUALITY_ECONOMICS</category>
-      <level>MANAGER</level>
-      <rank>9</rank>
-    </item>
-    <item>
-      <title>AI tokens and context windows explained: what they mean for cost and quality</title>
-      <link>
-        https://dev.to/mosaddik-dev/ai-tokens-and-context-windows-explained-what-they-mean-for-cost-and-quality-210a</link>
-      <pubDate>Mon, 28 Dec 2026 13:00:00 +0000</pubDate>
-      <category>AI_(general)</category>
-      <level>JUNIOR</level>
-      <rank>7</rank>
-    </item>
-    <item>
-      <title>Why every build gets its own virtual machine</title>
-      <link>https://dev.to/hpoyrazk/why-every-build-gets-its-own-virtual-machine-2i24</link>
-      <pubDate>Mon, 28 Dec 2026 13:00:00 +0000</pubDate>
-      <category>SHIFT_LEFT_TESTING/SHIFT_RIGHT_TESTING/CI/CD</category>
-      <level>SENIOR</level>
-      <rank>13</rank>
-    </item>
-    <item>
-      <title>How to Investigate a Windows Compromise</title>
-      <link>
-        https://bevijaygupta.medium.com/how-to-investigate-a-windows-compromise-f43f857b7b1b?source=rss-1056708af987------2</link>
-      <pubDate>Mon, 28 Dec 2026 06:16:22 +0000</pubDate>
-      <category>SECURITY_TESTING</category>
-      <level>JUNIOR</level>
-      <rank>8</rank>
-    </item>
-    <item>
-      <title>How Malware Detects Virtual Machines</title>
-      <link>
-        https://bevijaygupta.medium.com/how-malware-detects-virtual-machines-37342f439361?source=rss-1056708af987------2</link>
-      <pubDate>Sun, 27 Dec 2026 07:09:04 +0000</pubDate>
-      <category>SECURITY_TESTING</category>
-      <level>SENIOR</level>
-      <rank>11</rank>
-    </item>
-    <item>
-      <title>Just Because We Can Count It, Should We?</title>
-      <link>https://mkedemo.wordpress.com/2026/12/28/just-because-we-can-count-it-should-we/</link>
-      <pubDate>Mon, 28 Dec 2026 10:31:29 +0000</pubDate>
-      <category>QUALITY_GOVERNANCE</category>
-      <level>MANAGER</level>
-      <rank>4</rank>
-    </item>
-    <item>
-      <title>Why do the goals I set for my team sometimes backfire?</title>
-      <link>
-        https://andiroberts.com/leadership-questions/why-do-the-goals-i-set-for-my-team-sometimes-backfire</link>
-      <pubDate>Mon, 28 Dec 2026 08:00:05 +0000</pubDate>
-      <category>SOFT_SKILLS/WELLNESS/COACHING</category>
-      <level>MANAGER</level>
-      <rank>10</rank>
-    </item>
-    <item>
-      <title>How can I be more motivated when working as a remote leader?</title>
-      <link>https://andiroberts.com/leadership-questions/how-to-stay-motivated-as-a-remote-leader</link>
-      <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
-      <category>SOFT_SKILLS/WELLNESS/COACHING</category>
-      <level>MANAGER</level>
-      <rank>11</rank>
+      <rank>15</rank>
     </item>
     <item>
       <title>SpaceX пояснила блокування Starlink | Meta запускає нову соцмережу | Весілля
@@ -336,56 +287,122 @@
       <pubDate>Mon, 28 Dec 2026 11:00:07 +0000</pubDate>
       <category>OTHER</category>
       <level>JUNIOR</level>
-      <rank>17</rank>
+      <rank>18</rank>
     </item>
     <item>
-      <title>Making effective use of AI in the energy sector: adesso at E-world 2027</title>
+      <title>A Muon was Detected to Ring This Bell</title>
+      <link>https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/</link>
+      <pubDate>Tue, 29 Dec 2026 12:00:56 +0000</pubDate>
+      <category>DIY/FUN</category>
+      <level>JUNIOR</level>
+      <rank>28</rank>
+    </item>
+    <item>
+      <title>Windows on ARM? Try ’98 on Apple Silicon</title>
+      <link>https://hackaday.com/2026/12/29/windows-on-arm-try-98-on-apple-silicon/</link>
+      <pubDate>Tue, 29 Dec 2026 09:00:47 +0000</pubDate>
+      <category>DIY/FUN</category>
+      <level>JUNIOR</level>
+      <rank>24</rank>
+    </item>
+    <item>
+      <title>DIY Drone Blaster from Microwave Oven Parts</title>
+      <link>https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts/</link>
+      <pubDate>Tue, 29 Dec 2026 06:00:42 +0000</pubDate>
+      <category>DIY/FUN</category>
+      <level>JUNIOR</level>
+      <rank>26</rank>
+    </item>
+    <item>
+      <title>Measuring 20-Nanometer Displacements with an Opto-Interrupter</title>
       <link>
-        https://www.adesso.de/en/news/blog/making-effective-use-of-ai-in-the-energy-sector-adesso-at-e-world-2027.jsp</link>
-      <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
-      <category>AI_(general)</category>
+        https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/</link>
+      <pubDate>Tue, 29 Dec 2026 03:00:50 +0000</pubDate>
+      <category>DIY/FUN</category>
+      <level>SENIOR</level>
+      <rank>32</rank>
+    </item>
+    <item>
+      <title>40c3: Liberating Distance Measurement on the ESP32-C3</title>
+      <link>https://hackaday.com/2026/12/28/40c3-liberating-distance-measurement-on-the-esp32-c3/</link>
+      <pubDate>Tue, 29 Dec 2026 00:00:01 +0000</pubDate>
+      <category>DIY/FUN</category>
+      <level>JUNIOR</level>
+      <rank>22</rank>
+    </item>
+    <item>
+      <title>Firing a Marx Generator with a Laser-Triggered Spark Gap</title>
+      <link>
+        https://hackaday.com/2026/12/28/firing-a-marx-generator-with-a-laser-triggered-spark-gap/</link>
+      <pubDate>Mon, 28 Dec 2026 21:00:10 +0000</pubDate>
+      <category>OTHER</category>
+      <level>JUNIOR</level>
+      <rank>25</rank>
+    </item>
+    <item>
+      <title>Open-Source Laser Powder Bed Fusion Machine</title>
+      <link>https://hackaday.com/2026/12/28/open-source-laser-powder-bed-fusion-machine/</link>
+      <pubDate>Mon, 28 Dec 2026 18:00:00 +0000</pubDate>
+      <category>DIY/FUN</category>
+      <level>JUNIOR</level>
+      <rank>24</rank>
+    </item>
+    <item>
+      <title>AI-Powered Cyberattacks Are Changing the Rules. Is Your Business Ready?</title>
+      <link>
+        https://greenido.dev/2026/12/28/ai-powered-cyberattacks-are-changing-the-rules-is-your-business-ready/</link>
+      <pubDate>Mon, 28 Dec 2026 16:08:00 +0000</pubDate>
+      <category>SECURITY_TESTING</category>
       <level>MANAGER</level>
       <rank>2</rank>
     </item>
     <item>
-      <title>Convert OpenAPI and HAR to JMeter Test Plans with Feather Wand</title>
-      <link>https://qainsights.com/openapi-har-to-jmeter/</link>
-      <pubDate>Mon, 28 Dec 2026 02:00:40 +0000</pubDate>
-      <category>TEST_AUTOMATION</category>
-      <level>JUNIOR</level>
-      <rank>2</rank>
+      <title>AI Code Review Without the Bug: Claude Code 275 Findings, Codex 34</title>
+      <link>https://garyparker.dev/blog/ai-code-review-bots-seeded-bugs</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI_GENERATED_TESTS</category>
+      <level>SENIOR</level>
+      <rank>14</rank>
     </item>
     <item>
-      <title>Honeycomb Incident – Nov 25, 2026</title>
-      <link>https://surfingcomplexity.blog/2026/12/27/honeycomb-incident-nov-25-2026/</link>
-      <pubDate>Mon, 28 Dec 2026 05:11:15 +0000</pubDate>
-      <category>SRE</category>
+      <title>Human Need: Economics OrXX Through Humanity</title>
+      <link>https://newsletter.kentbeck.com/p/human-need-economics-orxx-through</link>
+      <pubDate>Mon, 28 Dec 2026 15:42:30 +0000</pubDate>
+      <category>PRODUCT_QUALITY_ECONOMICS</category>
       <level>SENIOR</level>
+      <rank>20</rank>
+    </item>
+    <item>
+      <title>You should be AI prototyping live in meetings.</title>
+      <link>https://www.news.aakashg.com/p/ai-prototyping-stakeholder-meeting</link>
+      <pubDate>Mon, 28 Dec 2026 23:45:21 +0000</pubDate>
+      <category>AI_(general)</category>
+      <level>JUNIOR</level>
       <rank>10</rank>
     </item>
     <item>
-      <title>Budú v budúcnosti všetko vlastniť a ovládať AI korporácie?</title>
-      <link>https://opportunist.global/sk/budu-v-buducnosti-vsetko-vlastnit-ai-korporacie/</link>
-      <pubDate>Sun, 27 Dec 2026 17:34:14 +0000</pubDate>
-      <category>AI_(general)</category>
+      <title>How to AI Prototype Live in a Meeting, with Dejan Krstic, ex-Group PM at Spotify</title>
+      <link>https://www.news.aakashg.com/p/dejan-krstic-podcast</link>
+      <pubDate>Mon, 28 Dec 2026 23:30:00 +0000</pubDate>
+      <category>BOOKS/CONFERENCES/PODCASTS/RESOURCES</category>
       <level>MANAGER</level>
-      <rank>2</rank>
+      <rank>11</rank>
     </item>
     <item>
-      <title>My SWE doomsday canaries</title>
-      <link>https://www.bitlog.com/2026/12/27/my-swe-doomsday-canaries/</link>
-      <pubDate>Sun, 27 Dec 2026 05:00:16 +0000</pubDate>
-      <category>AI_(general)</category>
-      <level>SENIOR</level>
-      <rank>16</rank>
+      <title>The Ultimate Guide to Managing a Team of Agents, with Rachel Dowling</title>
+      <link>https://www.news.aakashg.com/p/rachel-dowling-podcast</link>
+      <pubDate>Mon, 28 Dec 2026 23:15:00 +0000</pubDate>
+      <category>AGENTS/SKILLS/AGENTIC</category>
+      <level>MANAGER</level>
+      <rank>1</rank>
     </item>
     <item>
-      <title>Endings and Beginnings</title>
-      <link>https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/</link>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI_(general)</category>
-      <level>SENIOR</level>
-      <rank>8</rank>
+      <title>How to Excel at AI Usage in 2027, with Ryan Glasgow, CEO of Sprig</title>
+      <link>https://www.news.aakashg.com/p/ryan-glasgow-podcast</link>
+      <pubDate>Mon, 28 Dec 2026 23:00:00 +0000</pubDate>
+      <category>BOOKS/CONFERENCES/PODCASTS/RESOURCES</category>
+      <level>MANAGER</level>
+      <rank>10</rank>
     </item>
     <item>
       <title>Specialization defined by skills, not stack</title>
@@ -396,234 +413,306 @@
       <rank>22</rank>
     </item>
     <item>
+      <title>EUDI Wallet: What businesses really need to do by 2 January 2027</title>
+      <link>
+        https://www.adesso.de/en/news/blog/eudi-wallet-what-businesses-really-need-to-do-by-2-january-2027.jsp</link>
+      <pubDate>Tue, 29 Dec 2026 06:30:00 +0000</pubDate>
+      <category>OTHER</category>
+      <level>MANAGER</level>
+      <rank>17</rank>
+    </item>
+    <item>
+      <title>Making effective use of AI in the energy sector: adesso at E-world 2027</title>
+      <link>
+        https://www.adesso.de/en/news/blog/making-effective-use-of-ai-in-the-energy-sector-adesso-at-e-world-2027.jsp</link>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
+      <category>AI_(general)</category>
+      <level>MANAGER</level>
+      <rank>3</rank>
+    </item>
+    <item>
+      <title>Just Because We Can Count It, Should We?</title>
+      <link>https://mkedemo.wordpress.com/2026/12/28/just-because-we-can-count-it-should-we/</link>
+      <pubDate>Mon, 28 Dec 2026 10:31:29 +0000</pubDate>
+      <category>QUALITY_GOVERNANCE</category>
+      <level>MANAGER</level>
+      <rank>4</rank>
+    </item>
+    <item>
+      <title>Impossible Means You Just Didn’t Do It Yet</title>
+      <link>https://www.franksonnenbergonline.com/blog/impossible-means-you-just-didnt-do-it-yet/</link>
+      <pubDate>Tue, 29 Dec 2026 10:03:46 +0000</pubDate>
+      <category>SOFT_SKILLS/WELLNESS/COACHING</category>
+      <level>JUNIOR</level>
+      <rank>13</rank>
+    </item>
+    <item>
+      <title>Green on a Broken Login: Testing Passkeys with Playwright</title>
+      <link>
+        https://www.thegreenreport.blog/articles/green-on-a-broken-login-testing-passkeys-with-playwright/green-on-a-broken-login-testing-passkeys-with-playwright.html</link>
+      <pubDate>Mon, 28 Dec 2026 02:04:26 +0000</pubDate>
+      <category>PLAYWRIGHT</category>
+      <level>SENIOR</level>
+      <rank>4</rank>
+    </item>
+    <item>
+      <title>The Conversations Leaders Need to Keep Having in 2027</title>
+      <link>https://hbr.org/podcast/2026/12/the-conversations-leaders-need-to-keep-having-in-2027</link>
+      <pubDate>Tue, 29 Dec 2026 11:04:03 +0000</pubDate>
+      <category>BOOKS/CONFERENCES/PODCASTS/RESOURCES</category>
+      <level>MANAGER</level>
+      <rank>7</rank>
+    </item>
+    <item>
+      <title>The Most Popular HBR IdeaCast Episodes of 2026</title>
+      <link>https://hbr.org/2026/12/the-most-popular-hbr-ideacast-episodes-of-2026</link>
+      <pubDate>Mon, 28 Dec 2026 13:15:33 +0000</pubDate>
+      <category>BOOKS/CONFERENCES/PODCASTS/RESOURCES</category>
+      <level>MANAGER</level>
+      <rank>9</rank>
+    </item>
+    <item>
+      <title>The Charts That Help Explain 2026</title>
+      <link>https://hbr.org/2026/12/the-charts-that-help-explain-2026</link>
+      <pubDate>Mon, 28 Dec 2026 13:05:54 +0000</pubDate>
+      <category>AI_(general)</category>
+      <level>MANAGER</level>
+      <rank>8</rank>
+    </item>
+    <item>
+      <title>Última atualização do Windows 11 de 2026: o checklist de suporte para fechar o ano sem
+        erro</title>
+      <link>
+        https://dev.to/vinicalsouza/ultima-atualizacao-do-windows-11-de-2026-o-checklist-de-suporte-para-fechar-o-ano-sem-erro-322n</link>
+      <pubDate>Tue, 29 Dec 2026 12:39:25 +0000</pubDate>
+      <category>OTHER</category>
+      <level>JUNIOR</level>
+      <rank>27</rank>
+    </item>
+    <item>
+      <title>Why Copy-Trading High-Win-Rate Hyperliquid Whales Loses Money: Market Makers vs. HLP
+        Vaults vs. HFT Grid Bots</title>
+      <link>
+        https://dev.to/dojiowl/why-copy-trading-high-win-rate-hyperliquid-whales-loses-money-market-makers-vs-hlp-vaults-vs-hft-52mm</link>
+      <pubDate>Tue, 29 Dec 2026 12:39:21 +0000</pubDate>
+      <category>PRODUCT_QUALITY_ECONOMICS</category>
+      <level>SENIOR</level>
+      <rank>18</rank>
+    </item>
+    <item>
+      <title>One import cycle, three tracebacks — and a fourth line that isn't one</title>
+      <link>
+        https://dev.to/techbobby/one-import-cycle-three-tracebacks-and-a-fourth-line-that-isnt-one-15bf</link>
+      <pubDate>Tue, 29 Dec 2026 12:39:06 +0000</pubDate>
+      <category>OTHER</category>
+      <level>SENIOR</level>
+      <rank>29</rank>
+    </item>
+    <item>
+      <title>Ports Every IT Admin Should Know by Heart</title>
+      <link>https://dev.to/kirankumar_a/ports-every-it-admin-should-know-by-heart-2n35</link>
+      <pubDate>Tue, 29 Dec 2026 12:39:03 +0000</pubDate>
+      <category>OTHER</category>
+      <level>JUNIOR</level>
+      <rank>23</rank>
+    </item>
+    <item>
+      <title>How to switch from Claude Code to Codex without losing your agent's memory</title>
+      <link>
+        https://dev.to/zlareb1/how-to-switch-from-claude-code-to-codex-without-losing-your-agents-memory-4egi</link>
+      <pubDate>Tue, 29 Dec 2026 12:38:33 +0000</pubDate>
+      <category>AGENTS/SKILLS/AGENTIC</category>
+      <level>JUNIOR</level>
+      <rank>6</rank>
+    </item>
+    <item>
+      <title>Find broken URLs and new pages from any sitemap with Python</title>
+      <link>
+        https://dev.to/fjordlabs/find-broken-urls-and-new-pages-from-any-sitemap-with-python-5gf7</link>
+      <pubDate>Tue, 29 Dec 2026 12:38:25 +0000</pubDate>
+      <category>OTHER</category>
+      <level>JUNIOR</level>
+      <rank>20</rank>
+    </item>
+    <item>
+      <title>AI Coding Agent in 2027: 7 Checks Before You Trust It With Your Repo</title>
+      <link>
+        https://dev.to/hindidevguide/ai-coding-agent-in-2027-7-checks-before-you-trust-it-with-your-repo-lfb</link>
+      <pubDate>Tue, 29 Dec 2026 12:38:07 +0000</pubDate>
+      <category>AGENTS/SKILLS/AGENTIC</category>
+      <level>JUNIOR</level>
+      <rank>5</rank>
+    </item>
+    <item>
+      <title>Rank Fusion in Practice: Getting the Right Passage to the Model</title>
+      <link>
+        https://dev.to/intellibooksai/rank-fusion-in-practice-getting-the-right-passage-to-the-model-3h87</link>
+      <pubDate>Tue, 29 Dec 2026 12:38:06 +0000</pubDate>
+      <category>AI_(general)</category>
+      <level>SENIOR</level>
+      <rank>15</rank>
+    </item>
+    <item>
+      <title>Awesome Sandboxes</title>
+      <link>https://dev.to/shreyvijayvargiya/awesome-sandboxes-2o</link>
+      <pubDate>Tue, 29 Dec 2026 12:37:41 +0000</pubDate>
+      <category>AGENTS/SKILLS/AGENTIC</category>
+      <level>JUNIOR</level>
+      <rank>9</rank>
+    </item>
+    <item>
+      <title>Your equity protector EA stops working the moment you close the lid</title>
+      <link>
+        https://dev.to/desmath3/your-equity-protector-ea-stops-working-the-moment-you-close-the-lid-1ifj</link>
+      <pubDate>Tue, 29 Dec 2026 12:37:34 +0000</pubDate>
+      <category>OTHER</category>
+      <level>SENIOR</level>
+      <rank>30</rank>
+    </item>
+    <item>
+      <title>Brakvo: un lenguaje de programación en español e inglés con intérprete propio en Go</title>
+      <link>
+        https://dev.to/isrrrapr/brakvo-un-lenguaje-de-programacion-en-espanol-e-ingles-con-interprete-propio-en-go-2390</link>
+      <pubDate>Tue, 29 Dec 2026 12:36:54 +0000</pubDate>
+      <category>OTHER</category>
+      <level>SENIOR</level>
+      <rank>28</rank>
+    </item>
+    <item>
+      <title>Upwind differencing crushed my vortex by 36%: central vs upwind at Re=1000, 64x64</title>
+      <link>
+        https://dev.to/ryutai_ai/upwind-differencing-crushed-my-vortex-by-36-central-vs-upwind-at-re1000-64x64-mdd</link>
+      <pubDate>Tue, 29 Dec 2026 12:36:48 +0000</pubDate>
+      <category>OTHER</category>
+      <level>SENIOR</level>
+      <rank>29</rank>
+    </item>
+    <item>
+      <title>When a file is (accidentally) in a .gitignore file</title>
+      <link>https://seasidetesting.com/2026/12/28/when-a-file-is-accidentally-in-a-gitignore-file/</link>
+      <pubDate>Mon, 28 Dec 2026 16:51:54 +0000</pubDate>
+      <category>OTHER</category>
+      <level>JUNIOR</level>
+      <rank>23</rank>
+    </item>
+    <item>
+      <title>Software was plenty stochastic before LLMs came around</title>
+      <link>
+        https://surfingcomplexity.blog/2026/12/28/software-was-plenty-stochastic-before-llms-came-around/</link>
+      <pubDate>Tue, 29 Dec 2026 03:23:20 +0000</pubDate>
+      <category>AI_(general)</category>
+      <level>SENIOR</level>
+      <rank>11</rank>
+    </item>
+    <item>
+      <title>Honeycomb Incident – Nov 25, 2026</title>
+      <link>https://surfingcomplexity.blog/2026/12/27/honeycomb-incident-nov-25-2026/</link>
+      <pubDate>Mon, 28 Dec 2026 05:11:15 +0000</pubDate>
+      <category>SRE</category>
+      <level>SENIOR</level>
+      <rank>8</rank>
+    </item>
+    <item>
+      <title>💎 Why Is Today's AI Test Automation Fundamentally Flawed? Part-12: Most
+        self-proclaimed “AI Test Automation Specialists” have never actually delivered a successful
+        E2E test automation solution.</title>
+      <link>https://agileway.substack.com/p/why-is-todays-ai-test-automation-7e8</link>
+      <pubDate>Mon, 28 Dec 2026 17:22:16 +0000</pubDate>
+      <category>AI_GENERATED_TESTS</category>
+      <level>SENIOR</level>
+      <rank>9</rank>
+    </item>
+    <item>
+      <title>AI Has a Nutrition Label Now: Nobody Has to Print It</title>
+      <link>
+        https://smarterarticles.co.uk/ai-has-a-nutrition-label-now-nobody-has-to-print-it?pk_campaign=rss-feed</link>
+      <pubDate>Tue, 29 Dec 2026 02:00:30 +0000</pubDate>
+      <category>PRODUCT_QUALITY_ECONOMICS</category>
+      <level>MANAGER</level>
+      <rank>6</rank>
+    </item>
+    <item>
       <title>The Label Nobody Built: Why AI Music Goes Unmarked</title>
       <link>
         https://smarterarticles.co.uk/the-label-nobody-built-why-ai-music-goes-unmarked?pk_campaign=rss-feed</link>
       <pubDate>Mon, 28 Dec 2026 02:00:30 +0000</pubDate>
       <category>AI_(general)</category>
       <level>MANAGER</level>
-      <rank>7</rank>
+      <rank>5</rank>
     </item>
     <item>
-      <title>Explainability Debt: The Interest on Decisions Nobody Can Account For</title>
+      <title>Why do the goals I set for my team sometimes backfire?</title>
       <link>
-        https://smarterarticles.co.uk/explainability-debt-the-interest-on-decisions-nobody-can-account-for?pk_campaign=rss-feed</link>
-      <pubDate>Sun, 27 Dec 2026 02:00:30 +0000</pubDate>
-      <category>AI_(general)</category>
-      <level>MANAGER</level>
-      <rank>6</rank>
-    </item>
-    <item>
-      <title>2026: I Reached My Biggest Goal and Then Felt Empty</title>
-      <link>https://alexop.dev/posts/2026-year-in-review/</link>
-      <pubDate>Sun, 27 Dec 2026 11:54:00 +0000</pubDate>
+        https://andiroberts.com/leadership-questions/why-do-the-goals-i-set-for-my-team-sometimes-backfire</link>
+      <pubDate>Mon, 28 Dec 2026 08:00:05 +0000</pubDate>
       <category>SOFT_SKILLS/WELLNESS/COACHING</category>
-      <level>JUNIOR</level>
+      <level>MANAGER</level>
       <rank>12</rank>
     </item>
     <item>
-      <title>Speed, identity, and weekly readings!</title>
-      <link>https://refactoring.fm/p/speed-identity-and-weekly-readings</link>
-      <pubDate>Mon, 28 Dec 2026 11:02:06 +0000</pubDate>
+      <title>How can I be more motivated when working as a remote leader?</title>
+      <link>https://andiroberts.com/leadership-questions/how-to-stay-motivated-as-a-remote-leader</link>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 +0000</pubDate>
       <category>SOFT_SKILLS/WELLNESS/COACHING</category>
-      <level>SENIOR</level>
-      <rank>23</rank>
-    </item>
-    <item>
-      <title>The MCP Server Virtualization Pattern Explained</title>
-      <link>https://generativeprogrammer.com/p/the-mcp-server-virtualization-pattern</link>
-      <pubDate>Sun, 27 Dec 2026 09:53:59 +0000</pubDate>
-      <category>AGENTS/SKILLS/AGENTIC</category>
-      <level>SENIOR</level>
-      <rank>3</rank>
-    </item>
-    <item>
-      <title>How Our Sign-in Flow Became an Attack Vector</title>
-      <link>
-        https://levelup.gitconnected.com/how-our-sign-in-flow-became-an-attack-vector-237a5a8237e7?source=rss----5517fd7b58a6---4</link>
-      <pubDate>Mon, 28 Dec 2026 06:05:10 +0000</pubDate>
-      <category>SECURITY_TESTING</category>
-      <level>SENIOR</level>
-      <rank>4</rank>
-    </item>
-    <item>
-      <title>AI Agent System Design: How to Build an Agent as a Distributed System</title>
-      <link>
-        https://levelup.gitconnected.com/ai-agent-system-design-how-to-build-an-agent-as-a-distributed-system-ec6463cc4ac0?source=rss----5517fd7b58a6---4</link>
-      <pubDate>Mon, 28 Dec 2026 06:04:52 +0000</pubDate>
-      <category>AGENTS/SKILLS/AGENTIC</category>
-      <level>SENIOR</level>
-      <rank>2</rank>
-    </item>
-    <item>
-      <title>How to Build a Fine-Tuning Dataset for a Small Decision Model with Qwen3–0.6B</title>
-      <link>
-        https://levelup.gitconnected.com/how-to-build-a-fine-tuning-dataset-for-a-small-decision-model-with-qwen3-0-6b-f3a9d88d8575?source=rss----5517fd7b58a6---4</link>
-      <pubDate>Mon, 28 Dec 2026 06:04:37 +0000</pubDate>
-      <category>AI_GENERATED_TESTS</category>
-      <level>SENIOR</level>
-      <rank>17</rank>
-    </item>
-    <item>
-      <title>Crystal: A Ruby-like Go and Nim Alternative Only A Few Programmers Know</title>
-      <link>
-        https://levelup.gitconnected.com/crystal-a-ruby-like-go-and-nim-alternative-only-a-few-programmers-know-4707b922591a?source=rss----5517fd7b58a6---4</link>
-      <pubDate>Mon, 28 Dec 2026 06:04:21 +0000</pubDate>
-      <category>OTHER</category>
-      <level>JUNIOR</level>
-      <rank>23</rank>
-    </item>
-    <item>
-      <title>Learning About GPX By Fixing a Vibe-Coded App</title>
-      <link>
-        https://levelup.gitconnected.com/learning-about-gpx-by-fixing-a-vibe-coded-app-f84aa77c8b31?source=rss----5517fd7b58a6---4</link>
-      <pubDate>Mon, 28 Dec 2026 06:04:02 +0000</pubDate>
-      <category>OTHER</category>
-      <level>JUNIOR</level>
-      <rank>20</rank>
-    </item>
-    <item>
-      <title>Why I Ditched Python (and Docker) for a Native Go + Vue 3 Stack to Build an AI Platform</title>
-      <link>
-        https://levelup.gitconnected.com/why-i-ditched-python-and-docker-for-a-native-go-vue-3-stack-to-build-an-ai-platform-a6e9f9664ea4?source=rss----5517fd7b58a6---4</link>
-      <pubDate>Mon, 28 Dec 2026 06:03:49 +0000</pubDate>
-      <category>AI_(general)</category>
-      <level>SENIOR</level>
-      <rank>18</rank>
-    </item>
-    <item>
-      <title>Bayesian Forecasting with PyMC: A Beginner’s Guide</title>
-      <link>
-        https://levelup.gitconnected.com/bayesian-forecasting-with-pymc-a-beginners-guide-c956833d92f7?source=rss----5517fd7b58a6---4</link>
-      <pubDate>Mon, 28 Dec 2026 06:03:32 +0000</pubDate>
-      <category>MACHINE_LEARNING/DEEP_LEARNING</category>
-      <level>JUNIOR</level>
-      <rank>3</rank>
-    </item>
-    <item>
-      <title>I Forked an App That Turns Everything Into Obama. Now It Turns Everything Into Me.</title>
-      <link>
-        https://levelup.gitconnected.com/i-forked-an-app-that-turns-everything-into-obama-now-it-turns-everything-into-me-c9fe19406df1?source=rss----5517fd7b58a6---4</link>
-      <pubDate>Mon, 28 Dec 2026 06:03:16 +0000</pubDate>
-      <category>DIY/FUN</category>
-      <level>JUNIOR</level>
-      <rank>24</rank>
-    </item>
-    <item>
-      <title>10 Websites That Feel Illegal to Know (Part 7): Free AI Tools That Need No Account</title>
-      <link>
-        https://levelup.gitconnected.com/10-websites-that-feel-illegal-to-know-part-7-free-ai-tools-that-need-no-account-210e350d9300?source=rss----5517fd7b58a6---4</link>
-      <pubDate>Mon, 28 Dec 2026 06:02:59 +0000</pubDate>
-      <category>AI_(general)</category>
-      <level>JUNIOR</level>
-      <rank>5</rank>
-    </item>
-    <item>
-      <title>Why attention divides by √d</title>
-      <link>
-        https://levelup.gitconnected.com/why-attention-divides-by-d-297fa7b66746?source=rss----5517fd7b58a6---4</link>
-      <pubDate>Mon, 28 Dec 2026 06:02:43 +0000</pubDate>
-      <category>AI_(general)</category>
-      <level>SENIOR</level>
-      <rank>21</rank>
-    </item>
-    <item>
-      <title>Answers That Depend 2026, Part 2</title>
-      <link>https://kevingoldsmith.substack.com/p/answers-that-depend-2026-part-2</link>
-      <pubDate>Sun, 27 Dec 2026 08:07:28 +0000</pubDate>
-      <category>OTHER</category>
-      <level>SENIOR</level>
-      <rank>26</rank>
-    </item>
-    <item>
-      <title>Is AI Bloating Your Test Suite? What 30 Repos Show</title>
-      <link>https://dev-tester.com/is-ai-bloating-your-test-suite-what-30-repos-show/</link>
-      <pubDate>Mon, 28 Dec 2026 11:00:00 +0000</pubDate>
-      <category>AI_GENERATED_TESTS</category>
-      <level>SENIOR</level>
-      <rank>5</rank>
-    </item>
-    <item>
-      <title>Managers, here's why you should still hire human engineers</title>
-      <link>https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/</link>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI_(general)</category>
       <level>MANAGER</level>
-      <rank>1</rank>
-    </item>
-    <item>
-      <title>@adlrocha - My advice for the next 10 years</title>
-      <link>https://adlrocha.substack.com/p/adlrocha-my-advice-for-the-next-10</link>
-      <pubDate>Sun, 27 Dec 2026 09:01:53 +0000</pubDate>
-      <category>SOFT_SKILLS/WELLNESS/COACHING</category>
-      <level>JUNIOR</level>
       <rank>13</rank>
     </item>
     <item>
-      <title>The Cube Collective Is Listening</title>
-      <link>https://hackaday.com/2026/12/28/the-cube-collective-is-listening/</link>
-      <pubDate>Mon, 28 Dec 2026 12:00:44 +0000</pubDate>
-      <category>DIY/FUN</category>
-      <level>JUNIOR</level>
-      <rank>24</rank>
+      <title>TBM 459: Beyond Things (A PM Superskill)</title>
+      <link>https://cutlefish.substack.com/p/tbm-459-beyond-things-a-pm-superskill</link>
+      <pubDate>Mon, 28 Dec 2026 17:53:32 +0000</pubDate>
+      <category>CAREER</category>
+      <level>SENIOR</level>
+      <rank>23</rank>
     </item>
     <item>
-      <title>Reverse-Engineering an Ultra-Optimized Panel Voltage Meter</title>
-      <link>
-        https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter/</link>
-      <pubDate>Mon, 28 Dec 2026 09:00:35 +0000</pubDate>
-      <category>DIY/FUN</category>
-      <level>JUNIOR</level>
-      <rank>24</rank>
-    </item>
-    <item>
-      <title>Floptini: USB Floppy Controller on a Pico 2</title>
-      <link>https://hackaday.com/2026/12/27/floptini-usb-floppy-controller-on-a-pico-2/</link>
-      <pubDate>Mon, 28 Dec 2026 06:00:33 +0000</pubDate>
-      <category>DIY/FUN</category>
-      <level>JUNIOR</level>
-      <rank>24</rank>
-    </item>
-    <item>
-      <title>Hackaday Links: December 27, 2026</title>
-      <link>https://hackaday.com/2026/12/27/hackaday-links-december-27-2026/</link>
-      <pubDate>Mon, 28 Dec 2026 03:00:31 +0000</pubDate>
-      <category>OTHER</category>
-      <level>JUNIOR</level>
-      <rank>24</rank>
-    </item>
-    <item>
-      <title>Watching the Geminids By Radio</title>
-      <link>https://hackaday.com/2026/12/27/watching-the-geminids-by-radio/</link>
-      <pubDate>Mon, 28 Dec 2026 00:00:11 +0000</pubDate>
-      <category>DIY/FUN</category>
-      <level>JUNIOR</level>
-      <rank>25</rank>
-    </item>
-    <item>
-      <title>Hidden in the Noise: DIY Motorcycle IMU Learnings</title>
-      <link>https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings/</link>
-      <pubDate>Sun, 27 Dec 2026 21:00:17 +0000</pubDate>
-      <category>DIY/FUN</category>
-      <level>JUNIOR</level>
-      <rank>24</rank>
-    </item>
-    <item>
-      <title>How Computers Align 3D Scans With Iterative Closest Point</title>
-      <link>
-        https://hackaday.com/2026/12/27/how-computers-align-3d-scans-with-iterative-closest-point/</link>
-      <pubDate>Sun, 27 Dec 2026 18:00:20 +0000</pubDate>
+      <title>mandatory libcurl examples</title>
+      <link>https://daniel.haxx.se/blog/2026/12/29/mandatory-libcurl-examples/</link>
+      <pubDate>Tue, 29 Dec 2026 08:16:10 +0000</pubDate>
       <category>OTHER</category>
       <level>SENIOR</level>
-      <rank>25</rank>
+      <rank>31</rank>
     </item>
     <item>
-      <title>ChatGPT is working on a built-in Spotify music player</title>
-      <link>https://www.testingcatalog.com/chatgpt-is-working-on-a-built-in-spotify-music-player/</link>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 -0000</pubDate>
+      <title>Playwright MCP Network Mocking: Mock and Abort APIs Locally</title>
+      <link>https://qainsights.com/playwright-mcp-network-mocking/</link>
+      <pubDate>Mon, 28 Dec 2026 18:16:16 +0000</pubDate>
+      <category>PLAYWRIGHT</category>
+      <level>JUNIOR</level>
+      <rank>4</rank>
+    </item>
+    <item>
+      <title>AIPerf LLM Load Testing: Multi-Turn Benchmarks on Linux</title>
+      <link>https://qainsights.com/aiperf-llm-load-testing/</link>
+      <pubDate>Mon, 28 Dec 2026 18:13:39 +0000</pubDate>
+      <category>PERFORMANCE_TESTING</category>
+      <level>JUNIOR</level>
+      <rank>2</rank>
+    </item>
+    <item>
+      <title>Convert OpenAPI and HAR to JMeter Test Plans with Feather Wand</title>
+      <link>https://qainsights.com/openapi-har-to-jmeter/</link>
+      <pubDate>Mon, 28 Dec 2026 02:00:40 +0000</pubDate>
+      <category>TEST_AUTOMATION</category>
+      <level>JUNIOR</level>
+      <rank>1</rank>
+    </item>
+    <item>
+      <title>SpaceXSI testing built-in presentation editor for Grok Bot</title>
+      <link>
+        https://www.testingcatalog.com/spacexsi-testing-built-in-presentation-editor-for-grok-bot/</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 -0000</pubDate>
       <category>AI_(general)</category>
       <level>JUNIOR</level>
-      <rank>9</rank>
+      <rank>8</rank>
+    </item>
+    <item>
+      <title>Reflections on deliberate practice</title>
+      <link>https://smallsheds.garden/blog/2026/reflections-on-deliberate-practice/</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 -0000</pubDate>
+      <category>SOFT_SKILLS/WELLNESS/COACHING</category>
+      <level>SENIOR</level>
+      <rank>24</rank>
     </item>
     <item>
       <title>Posts</title>
@@ -631,7 +720,7 @@
       <pubDate>Mon, 28 Dec 2026 00:00:00 -0000</pubDate>
       <category>OTHER</category>
       <level>SENIOR</level>
-      <rank>24</rank>
+      <rank>26</rank>
     </item>
     <item>
       <title>Blog archive</title>
@@ -639,33 +728,33 @@
       <pubDate>Mon, 28 Dec 2026 00:00:00 -0000</pubDate>
       <category>OTHER</category>
       <level>JUNIOR</level>
-      <rank>15</rank>
+      <rank>16</rank>
     </item>
     <item>
-      <title>My Freelance Developer Toolkit</title>
-      <link>https://vijayasekhar-deepak.beehiiv.com/p/my-freelance-developer-toolkit</link>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 -0000</pubDate>
-      <category>DIY/FUN</category>
-      <level>JUNIOR</level>
-      <rank>19</rank>
+      <title>Omnigent: A Meta-Harness to Combine, Control and Share Your AI Agents</title>
+      <link>
+        https://vijayasekhar-deepak.beehiiv.com/p/omnigent-a-meta-harness-to-combine-control-and-share-your-ai-agents</link>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 -0000</pubDate>
+      <category>AGENTS/SKILLS/AGENTIC</category>
+      <level>SENIOR</level>
+      <rank>5</rank>
     </item>
     <item>
       <title>The Observability Gambit: Telemetry, Difficulty and Evaluation as Predictors of LLM
         Chess Blunders</title>
-      <link>
-        https://nicolevanderhoeven.com/blog/20261228-the-observability-gambit-telemetry-difficulty-and-evaluation-as-predictors-of-llm-chess-blunders/</link>
+      <link>https://nicolevanderhoeven.com/blog/</link>
       <pubDate>Mon, 28 Dec 2026 00:00:00 -0000</pubDate>
       <category>AI_(general)</category>
       <level>SENIOR</level>
-      <rank>16</rank>
+      <rank>15</rank>
     </item>
     <item>
-      <title>An Agent Built 30 Benchmarks From a Sentence. The Hard Part Is Trusting Them.</title>
-      <link>https://everydaydatascience.com/article/benchsage-agent-built-benchmarks-trust</link>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 -0000</pubDate>
-      <category>AGENTS/SKILLS/AGENTIC</category>
-      <level>SENIOR</level>
-      <rank>15</rank>
+      <title>Five pandas groupby Traps: The Grouped Total Was $240 Short</title>
+      <link>https://everydaydatascience.com/article/pandas-groupby-traps-five-lost-totals</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 -0000</pubDate>
+      <category>OTHER</category>
+      <level>JUNIOR</level>
+      <rank>21</rank>
     </item>
   </channel>
 </rss>
